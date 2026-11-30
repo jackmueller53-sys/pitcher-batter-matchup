@@ -1,15 +1,11 @@
 {
-  "fetchedAt": "2026-11-29T16:48:42.842Z",
+  "fetchedAt": "2026-11-30T20:55:54.749Z",
   "season": 2026,
   "counts": {
-    "batters": 0,
-    "pitchers": 0,
-    "stuffplus": 0
+    "batters": 534,
+    "pitchers": 539,
+    "stuffplus": 868
   },
-  "errors": [
-    "bat: HTTP 403 https://www.fangraphs.com/api/leaders/major-league/data?pos=all&stats=bat&lg=all&qual=50&type=8&seas (proxies also failed)",
-    "pit: FG pit/8 bad JSON: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
-    "stuffplus: FG pit/36 bad JSON: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
-  ],
-  "durationMs": 62032
+  "errors": [],
+  "durationMs": 919
 }
