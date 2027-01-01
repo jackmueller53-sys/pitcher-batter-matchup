@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-31T16:03:18.705Z",
-  "season": 2026,
+  "fetchedAt": "2027-01-01T16:27:29.417Z",
+  "season": 2027,
   "counts": {
-    "batters": 200,
-    "pitchers": 200,
-    "stuffplus": 200
+    "batters": 0,
+    "pitchers": 0,
+    "stuffplus": 0
   },
   "errors": [],
-  "durationMs": 976
+  "durationMs": 373
 }
